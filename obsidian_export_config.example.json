@@ -1,0 +1,14 @@
+{
+    "vault_path": "/home/you/Obsidian/vault",
+    "toc_path": "path/to/toc-note.md",
+    "output_dir": "latex_build",
+    "preamble_template": "src/template/preamble.tex",
+    "bibliography": "path/to/library.bib",
+    "compiler": "latexmk",
+    "figures_dir": "figures",
+    "latex_compiler": "pdflatex",
+    "mpl_preamble": "import os\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nimport numpy as np",
+    "mpl_postamble": "if len(plt.get_fignums()) > 0:\n    plt.savefig(os.environ.get('OBSIDIAN_OUTFILE'), format='pdf', bbox_inches='tight', dpi=150)\nplt.close('all')",
+    "viewer": "zathura",
+    "poll_interval": 2
+}
