@@ -1,0 +1,8 @@
+latex_build/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+obsidian_export_config.json
+.DS_Store
