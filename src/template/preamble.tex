@@ -1,0 +1,33 @@
+\documentclass[{{fontsize|11pt}}, {{papersize|a4paper}}]{{{document_class|article}}}
+\usepackage{{{font|tgschola}}}
+\usepackage[margin={{{margin|1in}}}]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathpazo}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{braket}
+\usepackage{mathtools}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\usepackage[font=small]{caption}
+\usepackage[style={{{citation_style|numeric}}}]{biblatex}
+\addbibresource{references.bib}
+
+% Theorem environments (numbered per section)
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\let\proof\relax
+\let\endproof\relax
+\newtheorem{proof}[theorem]{Proof}
+
+{{preamble_extra}}
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
